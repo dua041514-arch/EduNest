@@ -1,0 +1,243 @@
+<!<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Computer Syllabus | EduNest</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fb;
+            color: #111827;
+        }
+
+        .header {
+            background: #2563eb;
+            color: white;
+            padding: 22px 35px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 30px;
+        }
+
+        .header p {
+            margin: 6px 0 0;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        .intro {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .intro h2 {
+            margin-top: 0;
+        }
+
+        .progress-text {
+            color: #6b7280;
+            margin-bottom: 10px;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 12px;
+            background: #e5e7eb;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            width: 11.11%;
+            height: 100%;
+            background: #2563eb;
+        }
+
+        .chapters {
+            display: grid;
+            gap: 15px;
+        }
+
+        .chapter {
+            background: white;
+            padding: 20px 25px;
+            border-radius: 14px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .chapter h3 {
+            margin: 0 0 6px;
+        }
+
+        .chapter p {
+            margin: 0;
+            color: #6b7280;
+        }
+
+        .status {
+            padding: 8px 13px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .progress {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .remaining {
+            background: #e5e7eb;
+            color: #4b5563;
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 25px;
+            text-decoration: none;
+            color: #2563eb;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                padding: 20px;
+            }
+
+            .header h1 {
+                font-size: 25px;
+            }
+
+            .chapter {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>💻 Computer Science</h1>
+        <p>EduNest — Class Management System</p>
+    </div>
+
+    <div class="container">
+
+        <div class="intro">
+            <h2>📚 Syllabus Progress</h2>
+
+            <p class="progress-text">
+                1 of 9 chapters currently in progress
+            </p>
+
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+
+        <div class="chapters">
+
+            <div class="chapter">
+                <div>
+                    <h3>1. Computer Networks</h3>
+                    <p>Currently being studied</p>
+                </div>
+                <span class="status progress">🟡 In Progress</span>
+            </div>
+
+            <div class="chapter">
+                <div>
+                    <h3>2. Computational Thinking and Algorithm</h3>
+                    <p>Not started yet</p>
+                </div>
+                <span class="status remaining">⬜ Remaining</span>
+            </div>
+
+            <div class="chapter">
+                <div>
+                    <h3>3. Object-Oriented Programming Using Python</h3>
+                    <p>Not started yet</p>
+                </div>
+                <span class="status remaining">⬜ Remaining</span>
+            </div>
+
+            <div class="chapter">
+                <div>
+                    <h3>4. Development of Graphical User Interface</h3>
+                    <p>Not started yet</p>
+                </div>
+                <span class="status remaining">⬜ Remaining</span>
+            </div>
+
+            <div class="chapter">
+                <div>
+                    <h3>5. Code Testing and Debugging</h3>
+                    <p>Not started yet</p>
+                </div>
+                <span class="status remaining">⬜ Remaining</span>
+            </div>
+
+            <div class="chapter">
+                <div>
+                    <h3>6. Data and Analysis</h3>
+                    <p>Not started yet</p>
+                </div>
+                <span class="status remaining">⬜ Remaining</span>
+            </div>
+
+            <div class="chapter">
+                <div>
+                    <h3>7. Hypothesis Testing</h3>
+                    <p>Not started yet</p>
+                </div>
+                <span class="status remaining">⬜ Remaining</span>
+            </div>
+
+            <div class="chapter">
+                <div>
+                    <h3>8. Applications of Computer Science</h3>
+                    <p>Not started yet</p>
+                </div>
+                <span class="status remaining">⬜ Remaining</span>
+            </div>
+
+            <div class="chapter">
+                <div>
+                    <h3>9. Cyber Security and Safe Digital Collaboration</h3>
+                    <p>Not started yet</p>
+                </div>
+                <span class="status remaining">⬜ Remaining</span>
+            </div>
+
+        </div>
+
+        <a href="/dashboard" class="back">← Back to Dashboard</a>
+
+    </div>
+
+</body>
+</html>

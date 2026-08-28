@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EduNest | Student Dashboard</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fb;
+            color: #111827;
+        }
+
+        .header {
+            background: #2563eb;
+            color: white;
+            padding: 22px 35px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 30px;
+        }
+
+        .header p {
+            margin: 6px 0 0;
+            font-size: 15px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        .welcome {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .welcome h2 {
+            margin-top: 0;
+        }
+
+        .welcome p {
+            color: #6b7280;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card p {
+            color: #6b7280;
+            line-height: 1.5;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #6b7280;
+            font-size: 14px;
+        }
+
+        .footer strong {
+            color: #2563eb;
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                padding: 20px;
+            }
+
+            .header h1 {
+                font-size: 25px;
+            }
+
+            .container {
+                margin: 25px auto;
+            }
+
+            .card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>EduNest 🎓</h1>
+        <p>Class Management System</p>
+    </div>
+
+    <div class="container">
+
+        <div class="welcome">
+            <h2>Welcome, Student! 👋</h2>
+            <p>
+                Your academic information is available here.
+                Explore your attendance, syllabus, tests and projects.
+            </p>
+        </div>
+
+        <div class="cards">
+
+            <a href="/attendance" class="card">
+                <h2>📅 Attendance</h2>
+                <p>View your attendance record and academic presence.</p>
+            </a>
+
+            <a href="/syllabus" class="card">
+                <h2>📚 Syllabus</h2>
+                <p>Check syllabus coverage and your learning progress.</p>
+            </a>
+
+            <a href="/tests" class="card">
+                <h2>📝 Monthly Tests</h2>
+                <p>View your monthly test results and performance.</p>
+            </a>
+
+            <a href="/projects" class="card">
+                <h2>💻 Computer Projects</h2>
+                <p>View your computer projects and academic work.</p>
+            </a>
+
+        </div>
+
+        <div class="footer">
+            <p>
+                <strong>EduNest</strong> · Class Management System
+            </p>
+
+            <p>
+                For Superior Group of Colleges, Pindi Bhattian
+            </p>
+
+            <p>
+                Created by <strong>Dua Zahra</strong>
+            </p>
+
+            <p>
+                Daughter of M. Yousaf
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>

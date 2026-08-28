@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fb;
+        }
+
+        .header {
+            background: #2563eb;
+            color: white;
+            padding: 22px 35px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+        }
+
+        .percentage {
+            font-size: 42px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 12px 18px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>📅 Attendance</h1>
+        <p>Class Management System</p>
+    </div>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Overall Attendance</h2>
+            <div class="percentage">85%</div>
+            <p>You have attended 85 out of 100 classes.</p>
+        </div>
+
+        <div class="card">
+            <h2>Attendance Status</h2>
+            <p>✅ Good attendance</p>
+        </div>
+
+        <a href="/dashboard" class="back">← Back to Dashboard</a>
+
+    </div>
+
+</body>
+</html>
